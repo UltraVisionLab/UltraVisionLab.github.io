@@ -1,7 +1,10 @@
-- title: "<a href=\"\" target=\"_blank\"><strong>UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction</strong></a>"
+- title: "<a href=\"https://openreview.net/forum?id=Jo1hZK6YQ8#discussion\" target=\"_blank\"><strong>UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction</strong></a>"
+  title1: "<a href=\"https://openreview.net/forum?id=Jo1hZK6YQ8#discussion\" target=\"_blank\"><strong>UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction</strong></a>"
+  image: UltraVoxelGS.png
+  description: UltraVoxelGS is the first 3D ultrasound reconstruction method to achieves both fast reconstruction and physically faithful rendering, bringing live spatial feedback during 2D ultrasound scanning within reach. It uses a feed-forward voxel-to-Gaussian model to predict 3D Gaussian parameters from a volume in a single pass. For faithful rendering, it decouples reflection from cumulative attenuation and leverages appearance continuity across adjacent slices for efficient render-time appearance adaptation. Evaluated on both real-world and simulated data, UltraVoxelGS achieves SOTA quality with over a 35× speedup—cutting time from 10–20 mins down to 10 secs.
   authors: "Yue Wang, Haoxin Chen, Xiaoqing Guo†."
   display: "_The Fortieth Annual Conference on Neural Information Processing Systems_ (**NeurIPS**), 2026."
-  highlight: 0
+  highlight: 1
 
 - title: "<a href=\"https://www.nature.com/articles/s41551-025-01578-3\" target=\"_blank\"><strong>A visually grounded language model for fetal ultrasound understanding</strong></a>"
   title1: "<a href=\"https://www.nature.com/articles/s41551-025-01578-3\" target=\"_blank\"><strong>A visually grounded language model for fetal ultrasound understanding</strong></a>"
