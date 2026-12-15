@@ -29,7 +29,13 @@ In this page, you can find the our publications in [2026](#2026),  [2025](#2025)
 <div class="col-sm-6 clearfix">
  <div class="well">
   <pubtit>{{ publi.title1 }}</pubtit>
+  
+  {% if publi.video and publi.video != "" %}
+  <video src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.video }}" class="img-responsive" width="33%" style="float: left; margin-right: 10px;" autoplay loop muted playsinline></video>
+  {% else %}
   <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" class="img-responsive" width="33%" style="float: left" />
+  {% endif %}
+  
   <p>{{ publi.description }}</p>
   <p>{{ publi.authors | markdownify | remove: '<p>' | remove: '</p>' }}</p>
   <p>{{ publi.display | markdownify | remove: '<p>' | remove: '</p>' }}</p>
