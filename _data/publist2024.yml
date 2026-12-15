@@ -35,7 +35,7 @@
   description: We investigate how estimating 3D fetal pose from freehand 2D ultrasound scanning can guide a sonographer to locate a head standard plane. Fetal head pose is estimated by the proposed Pose-GuideNet, a novel 2D/3D registration approach to align freehand 2D ultrasound to a 3D anatomical atlas without the acquisition of 3D ultrasound. Evaluations with probe motions demonstrate the feasibility of adopting Pose-GuideNet for freehand ultrasound-assisted navigation in a sensor-free environment.
   authors: "Qianhui Men, Xiaoqing Guo, Aris Papageorghiou, Alison Noble."
   display: "_International Conference on Medical Image Computing and Computer Assisted Intervention_ (**MICCAI 2024**), Marrakesh, Morocco."
-  highlight: 1
+  highlight: 0
 
 - title: "<a href=\"https://arxiv.org/abs/2406.02422\" target=\"_blank\"><strong>IterMask^2: Iterative Unsupervised Anomaly Segmentation via Spatial and Frequency Masking for Brain Lesions in MRI</strong></a> [<a href=\"https://github.com/ZiyunLiang/IterMask2\" target=\"_blank\">code</a>] <strong>(Early Accept, Oral)</strong>"
   title1: "<a href=\"https://arxiv.org/abs/2406.02422\" target=\"_blank\"><strong>IterMask^2: Iterative Unsupervised Anomaly Segmentation via Spatial and Frequency Masking for Brain Lesions in MRI</strong></a>"
