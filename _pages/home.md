@@ -22,8 +22,7 @@ permalink: /
     <!-- Items -->
     <div class="carousel-inner" markdown="0">
         <div class="item active">
-            <!-- <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/UltraVoxelGS.png" alt="Slide 1" /> -->
-            <video src="{{ site.url }}{{ site.baseurl }}/images/picpic/UltraVoxelGS.mp4" autoplay muted loop controls  alt="Slide 1"> </video>
+            <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/UltraVoxelGS.png" alt="Slide 1" />
         </div> 
         <div class="item">
             <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/Sonomate1.png" alt="Slide 2" />
