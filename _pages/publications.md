@@ -31,9 +31,9 @@ In this page, you can find the our publications in [2026](#2026),  [2025](#2025)
   <pubtit>{{ publi.title1 }}</pubtit>
   
   {% if publi.video and publi.video != "" %}
-  <video src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.video }}" class="img-responsive" width="33%" style="float: left; margin-right: 10px;" autoplay loop muted playsinline></video>
+  <video src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.video }}" class="img-responsive" width="50%" style="float: left; margin-right: 10px;" autoplay loop muted playsinline></video>
   {% else %}
-  <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" class="img-responsive" width="33%" style="float: left" />
+  <img src="{{ site.url }}{{ site.baseurl }}/images/pubpic/{{ publi.image }}" class="img-responsive" width="50%" style="float: left" />
   {% endif %}
   
   <p>{{ publi.description }}</p>
