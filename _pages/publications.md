@@ -99,13 +99,3 @@ In this page, you can find our selected publications in [2026](#2026),  [2025](#
   {{ publi.display }}
 
 {% endfor %}
-
-<!-- ## Before 2021 -->
-
-<!-- {% for publi in site.data.publist2020 %} -->
-
-  {{ forloop.index }}. {{ publi.title }} <br />
-  {{ publi.authors }} <br />
-  {{ publi.display }}
-
-{% endfor %}
